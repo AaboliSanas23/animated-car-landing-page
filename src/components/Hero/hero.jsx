@@ -23,11 +23,11 @@ const Hero = () => {
             
             {/* Hero Section */}
             <section
-              className="grid grid-cols-1 lg:grid-cols-2 min-h-[600px] lg:pt-[8%] md:pt-[13%] md:pb-[5%] lg:min-h-[800px] px-4 sm:px-6 lg:px-12 xl:px-20 py-8 lg:py-0"
+              className="grid grid-cols-1 lg:grid-cols-2 min-h-[600px] md:pt-[13%] md:pb-[5%] lg:min-h-[800px] px-4 sm:px-6 lg:px-12 xl:px-20 py-8 lg:py-0"
               
             >
               {/* Left Content */}
-              <div className="flex md:pl-[13%] flex-col justify-center space-y-6 lg:space-y-8 order-1 lg:order-1 mt-[30%] lg:mt-0">
+              <div className="flex md:pl-[8%] flex-col justify-center space-y-6 lg:space-y-8 order-1 lg:order-1 mt-[30%] lg:mt-0">
                 <motion.div
                   className="space-y-6 lg:space-y-8"
                   initial={{ opacity: 0, y: -100 }}
@@ -82,8 +82,7 @@ const Hero = () => {
                 >
                   <h1 className="text-lg sm:text-xl uppercase font-semibold">Vehicle features</h1>
                   <p className="text-xs sm:text-sm leading-relaxed sm:leading-loose">
-                    The car features rear-hinged suicide doors. Yuki Terai is
-                    credited with the exterior design. The interior fits four
+                    The car features rear-hinged suicide doors. The interior fits four
                     adults, with the front passengers seated on a single bench
                     seat. The dashboard is decorated in wood trim with a long
                     digital screen as the instrument and infotainment panel.
