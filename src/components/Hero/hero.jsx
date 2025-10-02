@@ -27,7 +27,7 @@ const Hero = () => {
               
             >
               {/* Left Content */}
-              <div className="flex md:pl-[8%] flex-col justify-center space-y-6 lg:space-y-8 order-1 lg:order-1 mt-[30%] lg:mt-0">
+              <div className="flex md:pl-[15%] flex-col justify-center space-y-6 lg:space-y-8 order-1 lg:order-1 mt-[30%] lg:mt-0">
                 <motion.div
                   className="space-y-6 lg:space-y-8"
                   initial={{ opacity: 0, y: -100 }}
