@@ -23,7 +23,7 @@ const Hero = () => {
             
             {/* Hero Section */}
             <section
-              className="grid grid-cols-1 lg:grid-cols-2 min-h-[600px] md:pt-[13%] md:pb-[5%] lg:min-h-[800px] px-4 sm:px-6 lg:px-12 xl:px-20 py-8 lg:py-0"
+              className="grid grid-cols-1 lg:grid-cols-2 min-h-[600px] lg:pt-[8%] md:pt-[13%] md:pb-[5%] lg:min-h-[800px] px-4 sm:px-6 lg:px-12 xl:px-20 py-8 lg:py-0"
               
             >
               {/* Left Content */}
